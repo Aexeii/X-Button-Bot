@@ -1,0 +1,12 @@
+{
+  "name": "botdash",
+  "version": "1.0.0",
+  "description": "BotDash — Playwright Automation Dashboard with Discord OAuth",
+  "private": true,
+  "scripts": {
+    "install:all": "cd backend && npm install && cd ../frontend && npm install",
+    "dev:backend":  "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "setup": "npm run install:all && cp backend/.env.example backend/.env && echo '\\n✅ Setup complete! Edit backend/.env then run dev:backend and dev:frontend'"
+  }
+}

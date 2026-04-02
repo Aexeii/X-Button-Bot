@@ -1,0 +1,13 @@
+{
+  "name": "discord-oauth-button-bot",
+  "version": "1.0.0",
+  "description": "Daily Playwright bot that logs in with Discord OAuth and clicks a button once per day.",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "playwright": "^1.52.0"
+  }
+}
